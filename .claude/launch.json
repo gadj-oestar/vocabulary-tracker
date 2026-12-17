@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["tracker/node_modules/vite/bin/vite.js", "portfolio", "--port", "5500", "--strictPort"],
+      "port": 5500
+    },
+    {
+      "name": "future-life",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["future-life/serve.mjs"],
+      "port": 5600
+    }
+  ]
+}
