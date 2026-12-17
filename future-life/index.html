@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Future Life — 2150</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+
+<div id="hud" hidden>
+  <div id="topbar" class="glass">
+    <strong id="clock"></strong>
+    <span id="weather"></span>
+    <span id="money"></span>
+  </div>
+  <div id="needs" class="glass"></div>
+  <div id="map" class="glass"><canvas id="minimap" width="180" height="180"></canvas><div id="where"></div></div>
+  <div id="mission" class="glass" hidden></div>
+  <div id="prompt" class="glass" hidden></div>
+  <div id="drive" class="glass" hidden></div>
+  <div id="activity" class="glass" hidden><div id="activity-label"></div><div class="track"><i id="activity-bar"></i></div></div>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="keys">ZQSD ou flèches : bouger · Maj : courir · Glisser : tourner la caméra · E : interagir · F : voiture · B : aménager · V : vue · P : smartphone</div>
+  <div id="build" class="glass" hidden><div id="build-help"></div><div id="build-tools"></div></div>
+  <button id="phone-button" class="glass">📱 Smartphone (P)</button>
+</div>
+
+<div id="panel" hidden role="dialog" aria-modal="true">
+  <div class="sheet glass">
+    <header><h2 id="panel-title"></h2><button id="panel-close" aria-label="Fermer">✕</button></header>
+    <div id="panel-body"></div>
+  </div>
+</div>
+
+<div id="start">
+  <div class="sheet glass">
+    <h1>FUTURE LIFE</h1>
+    <p>Néo-Kivu, 2150. Un petit appartement, une vieille voiture électrique, 900 crédits. Le reste, c'est votre vie.</p>
+    <button id="continue" class="primary" hidden>Continuer ma vie</button>
+    <button id="new" class="primary">Nouvelle vie</button>
+    <p id="load-error">Chargement du moteur 3D… (une connexion Internet est nécessaire)</p>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
